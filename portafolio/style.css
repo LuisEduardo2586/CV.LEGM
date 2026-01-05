@@ -1,0 +1,192 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0c0c0c;
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* NAV */
+header {
+  width: 100%;
+  padding: 20px 60px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #330000;
+  background-color: #0c0c0c;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+header .logo {
+  color: #ff4c4c;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+nav a {
+  margin-left: 35px;
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+}
+
+nav a:hover {
+  color: #ff4c4c;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.circle {
+  width: 140px;
+  height: 140px;
+  margin: 0 auto 40px;
+  border: 4px solid #ff4c4c;
+  border-radius: 50%;
+  overflow: hidden; /* recorta la imagen dentro del círculo */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1c1c1c;
+}
+
+/* Imagen dentro del círculo */
+.circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ajusta sin deformarse */
+  border-radius: 50%;
+}
+h1 {
+  font-size: 55px;
+  font-weight: 700;
+}
+
+h1 span {
+  color: #ff4c4c;
+}
+
+.desc {
+  font-size: 20px;
+  font-weight: 300;
+  color: #c5d0d8;
+  max-width: 800px;
+  margin: 10px auto 40px;
+  line-height: 1.6;
+}
+
+.btn {
+  padding: 16px 35px;
+  background-color: #ff4c4c;
+  color: black;
+  border: none;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #ff3b3b;
+}
+
+/* SECCIONES GENERALES */
+section {
+  padding: 100px 60px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+section h2 {
+  font-size: 40px;
+  color: #ff4c4c;
+  margin-bottom: 25px;
+  border-left: 5px solid #ff4c4c;
+  padding-left: 15px;
+}
+
+p, li {
+  font-size: 18px;
+  color: #d9d9d9;
+  line-height: 1.7;
+}
+
+/* PROYECTOS */
+.proyecto {
+  background-color: #161616;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  border-left: 4px solid #ff4c4c;
+}
+
+/* CONTACTO */
+.contact-info {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+iframe {
+  border-radius: 12px;
+  margin-top: 25px;
+  box-shadow: 0 0 15px rgba(255, 76, 76, 0.4);
+}
+body {
+  background-color: #0c0c0c;
+  background-image: url("WhatsApp\ Image\ 2025-12-12\ at\ 6.36.46\ PM\ \(1\).jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Capa oscura para bajar la opacidad real de la imagen */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.75); /* controla qué tan oscuro se ve */
+  backdrop-filter: blur(2px);          /* difumina la imagen, opcional */
+  z-index: -1;
+  
+}
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.proyecto {
+  display: block;
+  padding: 25px;
+  border-radius: 15px;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proyecto h3 {
+  margin-bottom: 10px;
+  color: #e80000;
+}
+
+.proyecto:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
